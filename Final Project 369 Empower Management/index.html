@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>369 Empower Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav>
+        <ul>
+           <li><a href="index.html">Home</a></li>
+           <li><a href="about.html">About Us</a></li>
+           <li><a href="services.html">Success Stories</a></li>
+           <li><a href="contact.html">Contact</a></li>
+           <li><a href="login.html">Login</a></li>
+           <li><a href="register.html">Register</a></li>
+        </ul>
+        <div class="burger" aria-expanded="false">☰</div>
+    </nav>
+
+    <section class="hero" id="Home">
+        <div class="slider-container">
+
+           <div class="slide active" style="background-image: url('img/Sld1.jpg');">
+                <h1>369 Empower Management</h1>
+                <p>Precision. Strategy. Impact.</p>
+                <a class="btn-gold" href="contact.html">Contact Us Today</a>
+            </div>
+
+           <div class="slide" style="background-image: url('img/Sld2.jpg');">
+                <h1>Scaling Visionary Ventures</h1>
+                <p>High-impact guidance for NFT, crypto, and business growth.</p>
+                <a class="btn-gold" href="contact.html">Contact Us Today</a>
+            </div>
+
+          <div class="slide" style="background-image: url('img/Sld3.jpg');">
+                <h1>Strategic Insight & Growth</h1>
+                <p>Transforming ideas into measurable results.</p>
+                <a class="btn-gold" href="contact.html">Contact Us Today</a>
+            </div>
+
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+
+        </div>
+    </section>
+
+    <section class="section" id="crypto">
+        <h2>Check Crypto Price</h2>
+        <input type="text" id="cryptoInput" placeholder="Enter cryptocurrency (e.g. bitcoin)" />
+        <button id="cryptoBtn">Check Price</button>
+        <p id="cryptoResult"></p>
+        </section>
+
+      <section class="section" id="services">
+        <h2>Success Stories</h2>
+        <input type="text" id="searchInput" placeholder="Search stories...">
+        <select id="categorySelect">
+            <option value="all">All</option>
+            <option value="nft">NFT</option>
+            <option value="strategy">Strategy</option>
+            <option value="trading">Trading</option>
+        </select>
+        <div id="storiesGrid" class="grid"></div>
+      </section>
+
+      <footer>
+        <p>© 2025 369 Empower Management. All rights reserved.</p>
+      </footer>
+
+      <script src="script.js"></script>
+      <script src="api.js"></script>
+
+</body>  
+</html>
